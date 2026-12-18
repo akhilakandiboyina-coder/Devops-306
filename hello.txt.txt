@@ -1,2 +1,4 @@
 I am learning Git and GitHub.
 This is my first Git assignment.
+I am learning Git and GitHub.
+This is my second Git assignment.
