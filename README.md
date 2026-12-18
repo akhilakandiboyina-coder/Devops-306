@@ -130,3 +130,4 @@ The application will open automatically in your browser at `http://localhost:850
 - **Fast Performance:** Model training on 50k IMDb reviews is cached persistently in `models/` (<0.1s startup time).
 - **Posters:** Uses curated poster URLs first, then looks up missing movie thumbnails from Wikipedia in one cached batch for both Browse Movies and recommendations. Generated SVG artwork remains as a fallback when no thumbnail is available.
 - **Dual Recommender:** Supports both exact movie title matching and review/vibe natural language search.
+Project updated successfully using Git and GitHub.
